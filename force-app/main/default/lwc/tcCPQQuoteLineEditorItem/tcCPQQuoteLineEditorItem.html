@@ -58,14 +58,19 @@
                         </button>
                     </div>
                 </template>
-                <lightning-input
-                    data-id="product"
-                    label="Product"
-                    value={_item.productDetail}
-                    onchange={handleFieldChange}
-                    class="slds-m-right_xxx-small"
-                    disabled>
-                </lightning-input>
+                <div class="product-with-code">
+                    <lightning-input
+                        data-id="product"
+                        label="Product"
+                        value={_item.productDetail}
+                        onchange={handleFieldChange}
+                        class="slds-m-right_xxx-small"
+                        disabled>
+                    </lightning-input>
+                    <template if:true={hasProductCodeToDisplay}>
+                        <p class="red-message">Product Code: {productCodeToDisplay}</p>
+                    </template>
+                </div>
             </div>
             </template>
             <template if:true={_item.isDryvit}>
