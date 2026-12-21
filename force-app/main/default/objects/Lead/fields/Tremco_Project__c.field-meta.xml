@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tremco_Project__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>SSN-329: Existing Tremco Project to link when the lead is converted. If blank, a new project is created from the lead&apos;s project fields.</description>
+    <inlineHelpText>Select an existing project before converting. Leave blank to create a new project from this lead&apos;s project information.</inlineHelpText>
+    <label>Tremco Project</label>
+    <referenceTo>Tremco_Project__c</referenceTo>
+    <relationshipLabel>Leads</relationshipLabel>
+    <relationshipName>Leads</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

@@ -96,6 +96,12 @@
     flex: 1; /* Grow to take available space */
 }
 
+.product-with-code {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
 .icon-container {
     margin-top: 18px;
 }
