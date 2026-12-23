@@ -159,6 +159,14 @@ import { LightningElement, api, track } from 'lwc';
         get isSapQuoteNumberPresent() {
             return this._item && this._item.sapQuoteNumber !== null && this._item.sapQuoteNumber !== '' && this._item.sapQuoteNumber !== undefined;
         }
+
+        get productCodeToDisplay() {
+            return this._item?.materialNumber || this._item?.productCode || this._item?.stockKeepingUnit || '';
+        }
+
+        get hasProductCodeToDisplay() {
+            return !!this.productCodeToDisplay;
+        }
         
         @api set item(value) {
             this._item = { ...value };
